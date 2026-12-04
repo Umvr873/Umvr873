@@ -36,6 +36,6 @@
 
 ## 📫 Get in touch
 
-[LinkedIn](https://www.linkedin.com/in/umar-mohammed-sani-032497311) · umarmuhammadsanijr@gmail.com · Abuja, Nigeria
+[LinkedIn](www.linkedin.com/in/umar-mohammed-sani-032497311) · umarmuhammadsanijr@gmail.com · Abuja, Nigeria
 
 Open to roles and collaborations in **AI/ML, data and software engineering**.
